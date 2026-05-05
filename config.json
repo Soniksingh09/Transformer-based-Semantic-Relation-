@@ -1,0 +1,9 @@
+{
+  "train": "data/real_dataset.csv",
+  "val": "data/real_dataset.csv",
+  "model": "roberta-base",
+  "epochs": 3,
+  "bs": 8,
+  "lr": 3e-5,
+  "max_len": 256
+}

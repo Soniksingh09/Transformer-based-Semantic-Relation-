@@ -1,0 +1,25 @@
+text_a,text_b,label,pred_prob,pred_label
+"The Taj Mahal is located in Agra, India.","Agra, India is home to the famous Taj Mahal.",1,0.49965188,0
+Water boils at 100 degrees Celsius under normal conditions.,"Under normal conditions, water reaches its boiling point at 100°C.",1,0.501514,1
+India got independence in 1947.,The independence of India was achieved in the year 1947.,1,0.5024268,1
+Photosynthesis converts sunlight into energy in plants.,Plants produce energy by converting sunlight in photosynthesis.,1,0.505396,1
+The capital of France is Paris.,Paris is the capital city of France.,1,0.5049986,1
+The human heart has four chambers.,There are four chambers in the human heart.,1,0.5027396,1
+Earth revolves around the Sun in 365 days.,It takes Earth 365 days to complete one revolution around the Sun.,1,0.5037541,1
+Mahatma Gandhi is known as the Father of the Nation in India.,"In India, Mahatma Gandhi is called the Father of the Nation.",1,0.4992509,0
+The Pacific Ocean is the largest ocean in the world.,The world's largest ocean is the Pacific Ocean.,1,0.50294745,1
+The Great Wall of China is visible from space.,"From space, astronauts can see the Great Wall of China.",1,0.5012034,1
+The internet has revolutionized communication.,Communication has been transformed by the internet.,1,0.5002526,1
+Mount Everest is the highest peak in the world.,The tallest mountain on Earth is Mount Everest.,1,0.50154924,1
+Climate change is a global issue.,The rising temperatures across the globe indicate climate change.,1,0.50323224,1
+Machine learning helps computers learn from data.,Cricket is the most popular sport in India.,0,0.50030863,1
+He plays football every Sunday.,She reads a book every night.,0,0.49773514,0
+The sun rises in the east.,Bananas are yellow when ripe.,0,0.501933,1
+Electric cars use batteries for power.,The cheetah is the fastest land animal.,0,0.5025396,1
+Shakespeare wrote Romeo and Juliet.,The Amazon rainforest is the largest rainforest in the world.,0,0.4998503,0
+Water is essential for life.,Mount Fuji is in Japan.,0,0.49906978,0
+Photosynthesis occurs in plants.,The Eiffel Tower is located in Paris.,0,0.49981996,0
+The Earth orbits the Sun.,Soccer is popular in South America.,0,0.50067455,1
+The moon has no atmosphere.,Chocolate is made from cocoa beans.,0,0.49959162,0
+Oxygen is needed for respiration.,Basketball was invented in the USA.,0,0.4984604,0
+The smartphone has become a necessity in daily life.,Penguins live in Antarctica.,0,0.49938235,0
